@@ -1,0 +1,14 @@
+[Unit]
+Description=Secure USB monitor
+After=network.target
+
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -m src.cli monitor
+WorkingDirectory=/opt/secure-usb-project
+Restart=on-failure
+
+
+[Install]
+WantedBy=multi-user.target

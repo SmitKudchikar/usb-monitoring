@@ -1,0 +1,4 @@
+# trigger when a USB block device is added; you can run a small script
+# that launches the monitor or sends a notification. This is only an example
+# and may require customizing for your distro.
+ACTION=="add", SUBSYSTEM=="block", KERNEL=="sd*", RUN+="/usr/local/bin/secure-usb-on-insert.sh"
